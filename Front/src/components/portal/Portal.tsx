@@ -28,13 +28,13 @@ function LogosColaboradores() {
     );
 }
 
-// Créditos del pie (roles indicados por Aldahir, 30 nov 2026). Para agregar un perfil, pon su dirección en `linkedin`.
-const equipo: { nombre: string; iniciales: string; rol: string; lider?: boolean; linkedin?: string }[] = [
-    { nombre: "Jesús Aldahir Hernández Medina", iniciales: "AH", rol: "Full stack developer", lider: true, linkedin: "https://www.linkedin.com/in/jes%C3%BAs-aldahir-hern%C3%A1ndez-medina-623ab1448/" },
-    { nombre: "Luis Ángel González Fránquez", iniciales: "LG", rol: "Backend developer", linkedin: "https://www.linkedin.com/in/luis-angel-gonz%C3%A1lez-fr%C3%A1nquez-3929083b2/" },
-    { nombre: "Roberto López Águila", iniciales: "RL", rol: "Backend developer", linkedin: "https://www.linkedin.com/in/roberto-l%C3%B3pez-5a35bb3a7" },
-    { nombre: "Stephanie Yamilé Díaz García", iniciales: "SD", rol: "Backend developer", linkedin: "https://mx.linkedin.com/in/stephanie-yamil%C3%A9-d%C3%ADaz-garc%C3%ADa-02305b1a4" },
-    { nombre: "Valeria Benitez Gonzales", iniciales: "VB", rol: "Backend developer", linkedin: "https://www.linkedin.com/in/valeria-benitez-5b93512a6/" },
+// Créditos del pie (roles indicados por Aldahir, 30 nov 2026). La función (Backend, Frontend...) va en dorado arriba del nombre. Para agregar un perfil, pon su dirección en `linkedin`.
+const equipo: { nombre: string; iniciales: string; rol: string; linkedin?: string }[] = [
+    { nombre: "Jesús Aldahir Hernández Medina", iniciales: "AH", rol: "Full stack", linkedin: "https://www.linkedin.com/in/jes%C3%BAs-aldahir-hern%C3%A1ndez-medina-623ab1448/" },
+    { nombre: "Luis Ángel González Fránquez", iniciales: "LG", rol: "Backend", linkedin: "https://www.linkedin.com/in/luis-angel-gonz%C3%A1lez-fr%C3%A1nquez-3929083b2/" },
+    { nombre: "Roberto López Águila", iniciales: "RL", rol: "Backend", linkedin: "https://www.linkedin.com/in/roberto-l%C3%B3pez-5a35bb3a7" },
+    { nombre: "Stephanie Yamilé Díaz García", iniciales: "SD", rol: "Backend", linkedin: "https://mx.linkedin.com/in/stephanie-yamil%C3%A9-d%C3%ADaz-garc%C3%ADa-02305b1a4" },
+    { nombre: "Valeria Benitez Gonzales", iniciales: "VB", rol: "Backend", linkedin: "https://www.linkedin.com/in/valeria-benitez-5b93512a6/" },
 ];
 
 function IconoLinkedin() {
@@ -53,20 +53,19 @@ function Creditos() {
                 <p>En colaboración con el Instituto Tecnológico de Tepic</p>
             </div>
             <ul className="pie-creditos__lista">
-                {equipo.map(({ nombre, iniciales, rol, lider, linkedin }) => {
+                {equipo.map(({ nombre, iniciales, rol, linkedin }) => {
                     const contenido = (
                         <>
                             <span className="pie-creditos__iniciales" aria-hidden="true">{iniciales}</span>
                             <span className="pie-creditos__textos">
-                                {lider && <span className="pie-creditos__lider">Líder del proyecto</span>}
-                                <span className="pie-creditos__nombre">{nombre}</span>
                                 <span className="pie-creditos__rol">{rol}</span>
+                                <span className="pie-creditos__nombre">{nombre}</span>
                             </span>
                             {linkedin && <span className="pie-creditos__linkedin"><IconoLinkedin /></span>}
                         </>
                     );
                     return (
-                        <li key={nombre} className={lider ? "pie-creditos__destacado" : undefined}>
+                        <li key={nombre}>
                             {linkedin
                                 ? <a className="pie-creditos__persona" href={linkedin} target="_blank" rel="noopener noreferrer" aria-label={`LinkedIn de ${nombre} (se abre en otra pestaña)`}>{contenido}</a>
                                 : <span className="pie-creditos__persona">{contenido}</span>}

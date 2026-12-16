@@ -923,7 +923,6 @@ html body .pagina-publica .menu-cuenta .menu-desplegable__cerrar {
 /* Créditos del pie: el líder a lo ancho y los demás de dos en dos; en teléfono, uno por renglón */
 @media (max-width: 1024px) {
   html body .pagina-publica .pie-creditos__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  html body .pagina-publica .pie-creditos__destacado { grid-column: 1 / -1; }
 }
 @media (max-width: 600px) {
   html body .pagina-publica .pie-creditos__lista { grid-template-columns: minmax(0, 1fr); }
