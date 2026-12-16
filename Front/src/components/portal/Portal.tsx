@@ -31,10 +31,10 @@ function LogosColaboradores() {
 // Créditos del pie (roles indicados por Aldahir, 30 nov 2026). La función (Backend, Frontend...) va en dorado arriba del nombre. Para agregar un perfil, pon su dirección en `linkedin`.
 const equipo: { nombre: string; iniciales: string; rol: string; linkedin?: string }[] = [
     { nombre: "Jesús Aldahir Hernández Medina", iniciales: "AH", rol: "Full stack", linkedin: "https://www.linkedin.com/in/jes%C3%BAs-aldahir-hern%C3%A1ndez-medina-623ab1448/" },
-    { nombre: "Luis Ángel González Fránquez", iniciales: "LG", rol: "Backend", linkedin: "https://www.linkedin.com/in/luis-angel-gonz%C3%A1lez-fr%C3%A1nquez-3929083b2/" },
-    { nombre: "Roberto López Águila", iniciales: "RL", rol: "Backend", linkedin: "https://www.linkedin.com/in/roberto-l%C3%B3pez-5a35bb3a7" },
-    { nombre: "Stephanie Yamilé Díaz García", iniciales: "SD", rol: "Backend", linkedin: "https://mx.linkedin.com/in/stephanie-yamil%C3%A9-d%C3%ADaz-garc%C3%ADa-02305b1a4" },
-    { nombre: "Valeria Benitez Gonzales", iniciales: "VB", rol: "Backend", linkedin: "https://www.linkedin.com/in/valeria-benitez-5b93512a6/" },
+    { nombre: "Luis Ángel González Fránquez", iniciales: "LG", rol: "Full stack", linkedin: "https://www.linkedin.com/in/luis-angel-gonz%C3%A1lez-fr%C3%A1nquez-3929083b2/" },
+    { nombre: "Roberto López Águila", iniciales: "RL", rol: "Full stack", linkedin: "https://www.linkedin.com/in/roberto-l%C3%B3pez-5a35bb3a7" },
+    { nombre: "Stephanie Yamilé Díaz García", iniciales: "SD", rol: "Full stack", linkedin: "https://mx.linkedin.com/in/stephanie-yamil%C3%A9-d%C3%ADaz-garc%C3%ADa-02305b1a4" },
+    { nombre: "Valeria Benitez Gonzales", iniciales: "VB", rol: "Full stack", linkedin: "https://www.linkedin.com/in/valeria-benitez-5b93512a6/" },
 ];
 
 function IconoLinkedin() {
